@@ -1,6 +1,6 @@
 Welcome to the Project_PA wiki!
 
-### **Modelo de dados:**
+# **Modelo de dados:**
 * Neste modelo estamos sempre a trabalhar, de forma geral, com "JsonElement" (classe abstrata), podendo depois o objeto em causa ser um "JsonObject", "JsonArray", "JsonString", "JsonNumber", "JsonBoolean" ou um "JsonNull";
 * A "JsonObject" é constituída por todos os tipos de "JsonElement" inclusive ela mesmo, tal como a "JsonArray";
 * Todos os "JsonElement", à exceção da "JsonObject", têm como argumento um valor, sendo através desse valor que se define o valor associado a cada um desses "JsonElement" ("JsonArray" - Array de "JsonElement", "JsonString" - String, "JsonNumber" - Number, "JsonBoolean" - Boolean, "JsonNull" - null);
