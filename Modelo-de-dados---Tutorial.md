@@ -15,5 +15,8 @@ Welcome to the Project_PA wiki!
 * * Está também disponível um método ("findAllStrings"), que devolve uma lista com todas as Strings que existem num certo "JsonElement" que é passado como argumento nesse mesmo método;
 * * Está também disponível um método ("findJsonObjectWithSpecificString"), que devolve uma lista com todas as "JsonObject", num certo "JsonElement", que tenham uma certa "JsonString" com um certo valor, sendo esse valor e esse "JsonElement" passados como argumento nesse mesmo método;
 * * Está também disponível um método (que também será importante mais à frente) que prepara a "key" de qualquer tipo de "JsonElement" de forma a que a mesma esteja pronta a ser mostrada na serialização de um "JsonElement" (colocar como argumento um boolean a false no método) ou numa "tree" (não colocar nada como argumento ou um true) - este método é um método que faz parte da classe abstrata "JsonElement", sendo apenas necessário fazer "JsonElement".keyToShow() caso se queira aceder a este método;
-* * ## **Resumindo:**
+* ## **Resumindo:**
+* * Se quiser criar um JSON terá de usar "JsonElement", ou seja, "JsonObject", "JsonArray", "JsonString", "JsonNumber", "JsonBoolean" e "JsonNull". Terá de definir os valores para os seus "JsonElement" criando instâncias dos mesmos e utilizando o método "setProperty" da classe "JsonObject" para fazer as associações que ache melhor;
+* * Caso queira varrer todos os constituintes do JSON poderá e deverá o usar o padrão de desenhos dos visitantes;
+* * 
 
