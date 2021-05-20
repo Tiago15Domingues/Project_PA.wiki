@@ -1,0 +1,11 @@
+Welcome to the Project_PA wiki!
+
+**# Modelo de dados:**
+* Neste modelo estamos sempre a trabalhar, de forma geral, com "JsonElement" (classe abstrata), podendo depois o objeto em causa ser um "JsonObject", "JsonArray", "JsonString", "JsonNumber", "JsonBoolean" ou um "JsonNull";
+* A "JsonObject" é constituída por todos os tipos de "JsonElement" inclusive ela mesmo, tal como a "JsonArray";
+* Todos os "JsonElement", à exceção da "JsonObject", têm como argumento um valor, sendo através desse valor que se define o valor associado a cada um desses "JsonElement" ("JsonArray" - Array de "JsonElement", "JsonString" - String, "JsonNumber" - Number, "JsonBoolean" - Boolean, "JsonNull" - null);
+* A classe "JsonObject" não necessita de nenhum argumento sendo o seu valor (uma lista de "JsonElement") definido através do método "setProperty" dessa mesma classe. Onde se define que "key" se associa a um certo "JsonElement", sendo esses os argumentos desse método;
+* Desta forma, e tendo em conta isto, podemos contruir e obter um JSON seja em que circunstância for;
+* A classe "JsonElement" é constituída por uma variável "parent", que representa o pai associado ao "JsonElement" em questão (que pode ser null caso o "JsonElement" seja o "rootNode" do JSON, ou seja, o "JsonElement" que tem na sua constituição, a diferentes profundidades, todos os outros "JsonElement" em causa ; esta variável irá ser apenas um "JsonArray" ou um "JsonObject") e uma variável "key", que representa a chave associada ao "JsonElement" em questão (que pode ser null, caso o "JsonElement" em causa não tenha uma "key" associada, caso que acontece quando o "parent" do "JsonElement" é um "JsonArray", caso contrário terá uma "key" que será uma String);
+* A "JsonElement" também está munida de um método ("accept") que irá permitir realizar um varrimento de formal simples por um certo "JsonElement", através da utilização do padrão de desenhos dos visitantes (como acontece na função que realiza a serialização de um JSON para texto, a função "passJsonElementToTextual"); Este varrimento permite fazer uma série de funcionalidades que impliquem a análise dos elementos que constituem o JSON em causa (e.g. realizar a procura de algo e realizar a serialização do JSON para texto);
+* Desta forma 
