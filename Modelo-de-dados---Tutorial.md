@@ -15,3 +15,5 @@ Welcome to the Project_PA wiki!
 * * * Está também disponível um método ("findAllStrings"), que devolve uma lista com todas as Strings que existem num certo "JsonElement" que é passado como argumento nesse mesmo método;
 * * * Está também disponível um método ("findJsonObjectWithSpecificString"), que devolve uma lista com todas as "JsonObject", num certo "JsonElement", que tenham uma certa "JsonString" com um certo valor, sendo esse valor e esse "JsonElement" passados como argumento nesse mesmo método;
 * * * Está também disponível um método (que também será importante mais à frente) que prepara a "key" de qualquer tipo de "JsonElement" de forma a que a mesma esteja pronta a ser mostrada na serialização de um "JsonElement" (colocar como argumento um boolean a false no método) ou numa "tree" (não colocar nada como argumento ou um true) - este método é um método que faz parte da classe abstrata "JsonElement", sendo apenas necessário fazer "JsonElement".keyToShow() caso se queira aceder a este método;
+* * ## **Resumindo:**
+
