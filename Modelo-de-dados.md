@@ -34,42 +34,35 @@ Com este modelo de dados é também possível derivar JSON a partir de objetos, 
 ***
 # **Exemplos de utilização:**
 * ### Cria um JSON com diferentes "JsonElement":  
-* * * * val jo = JsonObject()
-* * * * val jn = JsonNumber(123)
-* * * * jo.setProperty("KeyFor 'jn'",jn)
-* * * * val js = JsonString("Test")
-* * * * val jb = JsonBoolean(true)
-* * * * val jo2 = JsonObject()
-* * * *	val jN = JsonNull(null)
-* * * * jo2.setProperty("KeyFor 'jN'",jN)
-* * * * val ja = JsonArray(arrayOf(js,jb,jN))
-* * * * jo.setProperty("KeyFor 'ja'",ja)
-
+```
+val jo = JsonObject()
+val jn = JsonNumber(123)
+jo.setProperty("KeyFor 'jn'",jn)
+val js = JsonString("Test")
+val jb = JsonBoolean(true)
+val jo2 = JsonObject()
+val jN = JsonNull(null)
+jo2.setProperty("KeyFor 'jN'",jN)
+val ja = JsonArray(arrayOf(js,jb,jN))
+jo.setProperty("KeyFor 'ja'",ja)
+```
 * ### Fazer a serialização para texto de um JSON ("JsonElement"):
-* * * * passJsonElementToTextual(jo)
-
+```
+passJsonElementToTextual(jo)
+```
 * ### Utilização do padrão de desenhos dos visitantes:
-* * * * Presente no visitor presente no método "passJsonElementToTextual"
-
+```
+Presente no visitor presente no método "passJsonElementToTextual"
+```
 * ### Obter todas as Strings que existem num certo "JsonElement" (JSON):
-* * * * findAllStrings(ja)
-
+```
+findAllStrings(ja)
+```
 * ### Obter todos os "JsonObject", num certo "JsonElement", que tenham uma certa "JsonString" com um certo valor:
-* * * * findJsonObjectWithSpecificString(jsonObject2,"Peka")
-
+```
+findJsonObjectWithSpecificString(jsonObject2,"Peka")
+```
 * ### Obter o "JsonElement" (JSON) a partir de objetos:
-
-* * * * data class Student(
-* * * * @Exclude
-* * * * val number: Int?,
-* * * * @NKey("studentName")
-* * * * val name: String?,
-* * * * val repeting: Boolean?,
-* * * * val bestGrades: Collection<Any>?,
-* * * * val activities: HashMap<String, String>?,
-* * * * val bestFriend: Student?,
-* * * * val studentType: Enum<StudentType>? )
-* * * * )
 ```
 data class Student(
         @Exclude
@@ -82,8 +75,6 @@ data class Student(
         val bestFriend: Student?,
         val studentType: Enum<StudentType>?
 )
+var studentZeca : Student = Student(8000,"Zeca",true, setOf(12,14), hashMapOf("Indoor" to "Darts","Outside" to "Cross Country"),null,StudentType.Doctoral)
+getJSON(studentZeca)
 ```
-
-* * * * var studentZeca : Student = Student(8000,"Zeca",true, setOf(12,14), hashMapOf("Indoor" to "Darts","Outside" to "Cross Country"),null,StudentType.Doctoral)
-
-* * * * getJSON(studentZeca)
