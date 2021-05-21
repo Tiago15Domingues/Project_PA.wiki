@@ -21,7 +21,7 @@
 * Existe um método "traverse" da classe "Tree" da biblioteca "SWT" que permite fazer um varrimento (percorrer) de todos os elementos da árvore.
 ***
 **Exemplos de plug-ins atuais no código:**
-* **A aplicação destes plug-ins, depois de personalizados a gosto, necessita apenas, como referi, da adição dos plug-ins desenvolvidos ao ficheiro de configuração do seguinte modo:**
+* **Após a criação e personalização destes plug-ins é necessário apenas, como referi, da adição dos plug-ins desenvolvidos ao ficheiro de configuração do seguinte modo:**
 * * Uijson.setup=Visualization
 * * Uijson.actions=Edit,Write,Validate,ChangeJsonDisplayMode
 * ### **Visualização:**
