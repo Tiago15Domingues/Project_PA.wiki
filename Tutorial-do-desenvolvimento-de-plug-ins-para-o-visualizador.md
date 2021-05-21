@@ -19,3 +19,19 @@
 * Existe o método "autoRenameFile" que permite renomear automaticamente um ficheiro que esteja a ser criado mas que nesse processo acontece o nome do ficheiro já ter sido utilizado para a criação de outro ficheiro. Ao acontecer isso, basta chamar esta função, passando nos argumentos o nome do ficheiro que se ia escrever (default), o caminho até onde se pretende colocar esse ficheiro, o sufixo a ser aplicado a essa ficheiro e o que se pretende escrever nesse ficheiro;
 * Existe um método "expandAll" da classe "Tree" da biblioteca "SWT" que irá expandir todos os elementos da árvore visualmente;
 * Existe um método "traverse" da classe "Tree" da biblioteca "SWT" que permite fazer um varrimento (percorrer) de todos os elementos da árvore.
+***
+**Exemplos de plug-ins atuais no código:**
+* **A aplicação destes plug-ins, depois de personalizados a gosto, necessita apenas, como referi, da adição dos plug-ins desenvolvidos ao ficheiro de configuração do seguinte modo:**
+* * Uijson.setup=Visualization
+* * Uijson.actions=Edit,Write,Validate,ChangeJsonDisplayMode
+* ### **Visualização:**
+* * Temos a classe "Visualization" e neste plug-in:
+* * * Define-se um ícone de uma pasta para todos os "JsonObject" e "JsonArray" da árvore;
+* * * Altera-se o nome (que corresponde à sua "key") de cada "JsonObject" que tenha "key" se no seu valor (lista de "JsonElement") tiver uma "JsonString" com a "key" "town". A alteração ocorre e o novo valor será o valor associado a essa mesma "JsonString", em caso de mais que uma "JsonString" com essa "key", irá pervalecer a última;
+* * * Omite-se todos os "JsonObject" e "JsonArray" que não tenham nenhuma "key" associadas a eles. Não sendo omitido o seu contéudo (se não forem também um "JsonObject" ou "JsonArray" sem "key").
+* ### **Ações:**
+* * Temos 4 classes(ações):
+* * * A "Edit", onde se dá a possibilidade de editar de editar qualquer tipo de "JsonElement", exceto "JsonObject" e "JsonArray" que não tenham nenhuma "key" e "JsonNull", os restantes se não forem "JsonObject" e "JsonArray" é possível editar o seu valor, se forem será possível editar a sua "key". Esta edição acontece não só na árvore (visualmente) mas também no "JsonElement" associado ao elemento da árvore selecionado.
+* * * A "Write" que permite criar um ficheiro ".txt" cujo o conteúdo é a serialização para texto do "JsonElement" associado ao elemento da árvore selecionado;
+* * * A "Validate" que valida se todos os "JsonObject" têm uma certa "JsonString" com uma certa "key" no seu valor;
+* * * A "ChangeJsonDisplayMode" que fornece uma diferente forma de visualização de "JsonArray" e "JsonObject" que sejam apenas constituídos por "JsonNumber". Disponibilizando listas com o necessário para criar um gráfico com base nos valores desses "JsonElement".
