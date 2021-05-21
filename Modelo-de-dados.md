@@ -60,7 +60,7 @@ findAllStrings(ja)
 ```
 * ### Obter todos os "JsonObject", num certo "JsonElement", que tenham uma certa "JsonString" com um certo valor:
 ```
-findJsonObjectWithSpecificString(jsonObject2,"Peka")
+findJsonObjectWithSpecificString(jo,"Peka")
 ```
 * ### Obter o "JsonElement" (JSON) a partir de objetos:
 ```
