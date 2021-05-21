@@ -33,28 +33,17 @@ Com este modelo de dados é também possível derivar JSON a partir de objetos, 
 * Caso queira derivar JSON (obter o "JsonElement") a partir de objetos, podendo o processo ser adptado por vias de anotações nas classes desses objetos (podendo omitir (anotação "Exlude") ou alterar o nome associado a uma certa característica ((anotação  "NKey"), que será uma futura "key" no JSON, do objeto em questão), poderá e deverá utilizar o método "getJSON" - o método está preparado para qualquer classe, tenham elas um "Int", "String", "Boolean", "Collection", "HasMap", "dataclass", "enum" ou "null" nas suas características.
 ***
 # **Exemplos de utilização:**
-* Cria um JSON com diferentes "JsonElement":
-`       
-        val jo = JsonObject() 
-    	val jn = JsonNumber(123)
-    	jo.setProperty("KeyFor 'jn'",jn)
-    	val js = JsonString("Test")
-    	val jb = JsonBoolean(true)
-    	val jo2 = JsonObject()
-    	val jN = JsonNull(null)
-    	jo2.setProperty("KeyFor 'jN'",jN)
-    	val ja = JsonArray(arrayOf(js,jb,jN))
-	jo.setProperty("KeyFor 'ja'",ja)
-{{{val jo = JsonObject() 
-    	val jn = JsonNumber(123)
-    	jo.setProperty("KeyFor 'jn'",jn)
-    	val js = JsonString("Test")
-    	val jb = JsonBoolean(true)
-    	val jo2 = JsonObject()
-    	val jN = JsonNull(null)
-    	jo2.setProperty("KeyFor 'jN'",jN)
-    	val ja = JsonArray(arrayOf(js,jb,jN))
-	jo.setProperty("KeyFor 'ja'",ja)}}}
+* Cria um JSON com diferentes "JsonElement":  
+> > > > val jo = JsonObject() 
+> > > > val jn = JsonNumber(123)
+> > > > jo.setProperty("KeyFor 'jn'",jn)
+> > > > val js = JsonString("Test")
+> > > > val jb = JsonBoolean(true)
+> > > > val jo2 = JsonObject()
+> > > >	val jN = JsonNull(null)
+> > > > jo2.setProperty("KeyFor 'jN'",jN)
+> > > > val ja = JsonArray(arrayOf(js,jb,jN))
+> > > > jo.setProperty("KeyFor 'ja'",ja)
 * Fazer a serialização para texto de um JSON ("JsonElement"):
     	passJsonElementToTextual(jo)
 
