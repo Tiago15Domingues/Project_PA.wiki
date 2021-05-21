@@ -4,7 +4,7 @@
 * Está também preparado para instanciar objetos da biblioteca e fazer a sua serialização para texto.
 Com este modelo de dados é também possível derivar JSON a partir de objetos, podendo o processo ser adaptado por via de anotações nas classes desses objetos.
 ***
-# **Aspestos a ter em conta:**
+# **Aspetos a ter em conta:**
 * Todos os elementos do JSON são neste modelo de dados objetos do tipo da classe abstrata "JsonElement"; 
 
 * Podendo depois esses elementos serem objetos da classe "JsonObject", "JsonArray", "JsonString", "JsonNumber", "JsonBoolean" ou um "JsonNull", consoante o tipo de elemento JSON que se pretende produzir;
@@ -20,7 +20,7 @@ Com este modelo de dados é também possível derivar JSON a partir de objetos, 
 
 * Para associar os elementos do JSON como acher melhor tem ao seu dispor o método "setProperty" da classe "JsonObject". Para então associar um certo "JsonElement" ao "JsonObject" em questão (aqui estará a defenir o valor do "JsonObject" em causa, nos outros tipos de "JsonElement" essa defenição é feita no momento em que se intância a classe em causa). Sendo necessário, aqui, defenir a "key" que quer associar a esse "JsonElement"; Necessita, para que todos os processos dos modelos de dados funcionem corretamente (e.g "passJsonElementToTextual"), de associar sempre todos os "JsonElement" que cria a um "JsonArray" ou "JsonObject", excepto o "JsonObject" que pretende que seja o root do seu JSON, ou seja, o "JsonElement" que não terá "key" e não terá um "parent" associado a ele. A partir daí, se quiser, pode obter todas as características de todos os seus "JsonElement" individualmente;
 
-* Caso pretenda analisar e percorrer todos os elementos de um JSON poderá e deverá utilizar o padrão de desenhos dos visitantes utilizando o método "accept" da classe "JsonElement", percorrendo assim todos os "JsonElement" presentes na consituição do "JsonElement" em questão;
+* Caso pretenda analisar e percorrer todos os elementos de um JSON poderá e deverá utilizar o padrão de desenhos dos visitantes utilizando o método "accept" da classe "JsonElement", percorrendo assim todos os "JsonElement" presentes na constituição do "JsonElement" em questão;
 
 * Caso queira serializar um elemento JSON (um "JsonElement") para texto poderá e deverá utilizar o método "passJsonElementToTextual";
 
@@ -61,6 +61,10 @@ findAllStrings(ja)
 * ### Obter todos os "JsonObject", num certo "JsonElement", que tenham uma certa "JsonString" com um certo valor:
 ```
 findJsonObjectWithSpecificString(jo,"Peka")
+```
+* ### Obter a "key" de um "JsonElement", pronta para ser colocada na serialização para texto de um JSON ou numa árvore na UI
+```
+ja.keyToShow(false)
 ```
 * ### Obter o "JsonElement" (JSON) a partir de objetos:
 ```
