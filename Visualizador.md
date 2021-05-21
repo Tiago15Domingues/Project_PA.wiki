@@ -63,24 +63,24 @@
 ```
 		jsonElement.allJsonElementWithCertainKeyInsideContinuosNode("name")
 ```
-### **Obter o elemento ("JsonElement") atualmente selecionado na árvore:**
+* ### Obter o elemento ("JsonElement") atualmente selecionado na árvore:
 ```
 		uiJson.getSelectedElementData()
 ```
-### **Atualizar a árvore com base nos mesmos elementos que foram usados na sua construção:**
+* ### Atualizar a árvore com base nos mesmos elementos que foram usados na sua construção:
 ```
 		uiJson.updateTreeText()
 ```
-### **Renomear automaticamente um ficheiro que esteja a ser criado mas que nesse processo acontece o nome do ficheiro já ter sido utilizado para a criação de outro ficheiro:**
+* ### Renomear automaticamente um ficheiro que esteja a ser criado mas que nesse processo acontece o nome do ficheiro já ter sido utilizado para a criação de outro ficheiro:
 ```
 		Presente na classe "Write" um exemplo da sua utilização
 ```
-### **Expandir, visualmente, todos os elementos da árvore:**
+* ### Expandir, visualmente, todos os elementos da árvore:
 ```
 		Presente no método "open" da classe "Uijson":
 		tree.expandAll()
 ```
-### **Percorrer (como se de uma lista se trata-se) todos os elementos da árvore:**
+* ### Percorrer (como se de uma lista se trata-se) todos os elementos da árvore:
 		Presente no método "updateTreeText" da classe "Uijson"
 ```
 		tree.traverse { }
