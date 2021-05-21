@@ -81,7 +81,7 @@
 		tree.expandAll()
 ```
 * ### Percorrer (como se de uma lista se trata-se) todos os elementos da árvore:
-		Presente no método "updateTreeText" da classe "Uijson"
 ```
+		Presente no método "updateTreeText" da classe "Uijson"
 		tree.traverse { }
 ```
