@@ -33,7 +33,7 @@ Com este modelo de dados é também possível derivar JSON a partir de objetos, 
 * Caso queira derivar JSON (obter o "JsonElement") a partir de objetos, podendo o processo ser adptado por vias de anotações nas classes desses objetos (podendo omitir (anotação "Exlude") ou alterar o nome associado a uma certa característica ((anotação  "NKey"), que será uma futura "key" no JSON, do objeto em questão), poderá e deverá utilizar o método "getJSON" - o método está preparado para qualquer classe, tenham elas um "Int", "String", "Boolean", "Collection", "HasMap", "dataclass", "enum" ou "null" nas suas características.
 ***
 # **Exemplos de utilização:**
-* Cria um JSON com diferentes "JsonElement":  
+* ### Cria um JSON com diferentes "JsonElement":  
 * * * * val jo = JsonObject()
 * * * * val jn = JsonNumber(123)
 * * * * jo.setProperty("KeyFor 'jn'",jn)
@@ -45,19 +45,19 @@ Com este modelo de dados é também possível derivar JSON a partir de objetos, 
 * * * * val ja = JsonArray(arrayOf(js,jb,jN))
 * * * * jo.setProperty("KeyFor 'ja'",ja)
 
-* Fazer a serialização para texto de um JSON ("JsonElement"):
+* ### Fazer a serialização para texto de um JSON ("JsonElement"):
 * * * * passJsonElementToTextual(jo)
 
-* Utilização do padrão de desenhos dos visitantes:
+* ### Utilização do padrão de desenhos dos visitantes:
 * * * * Presente no visitor presente no método "passJsonElementToTextual"
 
-* Obter todas as Strings que existem num certo "JsonElement" (JSON):
+* ### Obter todas as Strings que existem num certo "JsonElement" (JSON):
 * * * * findAllStrings(ja)
 
-* Obter todos os "JsonObject", num certo "JsonElement", que tenham uma certa "JsonString" com um certo valor:
+* ### Obter todos os "JsonObject", num certo "JsonElement", que tenham uma certa "JsonString" com um certo valor:
 * * * * findJsonObjectWithSpecificString(jsonObject2,"Peka")
 
-* Obter o "JsonElement" (JSON) a partir de objetos:
+* ### Obter o "JsonElement" (JSON) a partir de objetos:
 
 * * * * data class Student(
 * * * * @Exclude
@@ -68,8 +68,21 @@ Com este modelo de dados é também possível derivar JSON a partir de objetos, 
 * * * * val bestGrades: Collection<Any>?,
 * * * * val activities: HashMap<String, String>?,
 * * * * val bestFriend: Student?,
-* * * * val studentType: Enum<StudentType>?
+* * * * val studentType: Enum<StudentType>? )
 * * * * )
+```
+data class Student(
+        @Exclude
+        val number: Int?,
+        @NKey("studentName")
+        val name: String?,
+        val repeting: Boolean?,
+        val bestGrades: Collection<Any>?,
+        val activities: HashMap<String, String>?,
+        val bestFriend: Student?,
+        val studentType: Enum<StudentType>?
+)
+```
 
 * * * * var studentZeca : Student = Student(8000,"Zeca",true, setOf(12,14), hashMapOf("Indoor" to "Darts","Outside" to "Cross Country"),null,StudentType.Doctoral)
 
