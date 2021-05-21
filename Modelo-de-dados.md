@@ -44,6 +44,7 @@ Com este modelo de dados é também possível derivar JSON a partir de objetos, 
 * * * * jo2.setProperty("KeyFor 'jN'",jN)
 * * * * val ja = JsonArray(arrayOf(js,jb,jN))
 * * * * jo.setProperty("KeyFor 'ja'",ja)
+"\t" * 
 * Fazer a serialização para texto de um JSON ("JsonElement"):
     	passJsonElementToTextual(jo)
 
