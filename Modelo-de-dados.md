@@ -1,5 +1,6 @@
 # **Introdução:**
-* Este modelo de dados está preparado para produzir e analisar dados no formato JSON.
+* Este modelo de dados está preparado para produzir e analisar dados no formato JSON;
+
 * Está também preparado para instanciar objetos da biblioteca e fazer a sua serialização para texto.
 Com este modelo de dados é também possível derivar JSON a partir de objetos, podendo o processo ser adaptado por via de anotações nas classes desses objetos.
 ***
