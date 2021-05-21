@@ -10,7 +10,7 @@
 
 * Plug-ins de visualização só podem ser utilizados 1 de cada vez. Plug-ins de ações podem ser usados vários ao mesmo tempo.
 
-* ** Os plug-in de ações presentes no código fazem as seguintes coisas:**
+* **Os plug-in de ações presentes no código fazem as seguintes coisas:**
 * * A "Edit", onde se dá a possibilidade de editar de editar qualquer tipo de "JsonElement", exceto "JsonObject" e "JsonArray" que não tenham nenhuma "key" e "JsonNull", os restantes se não forem "JsonObject" e "JsonArray" é possível editar o seu valor, se forem será possível editar a sua "key". Esta edição acontece não só na árvore (visualmente) mas também no "JsonElement" associado ao elemento da árvore selecionado.
 * * A "Write" que permite criar um ficheiro ".txt" cujo o conteúdo é a serialização para texto do "JsonElement" associado ao elemento da árvore selecionado;
 * * A "Validate" que valida se todos os "JsonObject" têm uma certa "JsonString" com uma certa "key" no seu valor;
